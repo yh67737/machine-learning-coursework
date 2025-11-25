@@ -1,0 +1,44 @@
+# --- Python 通用 ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- 虚拟环境 (如果不忽略，上传会巨慢无比) ---
+venv/
+.venv/
+env/
+.env
+
+# --- Jupyter Notebook (AI 项目必填) ---
+.ipynb_checkpoints/
+
+# --- 操作系统生成的垃圾文件 ---
+.DS_Store
+Thumbs.db
+
+# ---IDE 配置 (Pycharm/VSCode) ---
+.idea/
+.vscode/
+
+# --- 数据集 (通常太大，不上传 GitHub) ---
+data/
+dataset/
+*.pth
+*.pt
+*.pdf
+*.xlsx
+*.docx
+*.pptx
+*.rar
+*.doc
+*.h5
+*.gz
+fire.csv
+fire5.csv
+
+
+# --- ⚠️ 敏感信息 (防封号关键) ---
+# 任何包含 API Key 的文件名字
+config.py
+secrets.py
+keys.txt
